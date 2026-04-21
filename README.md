@@ -30,6 +30,43 @@ Welcome to my GitHub profile! I'm passionate about writing clean code, contribut
 
 ---
 
+## 🏆 GitHub Trophies (auto-updating)
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=nine1one&theme=radical&no-frame=true&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
+
+---
+
+## 📅 This Year's Stats (automatic)
+
+![GitHub Stats Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nine1one&theme=radical)
+
+| **Repos per language** | **Most productive times** |
+|------------------------|----------------------------|
+| ![Top Lang by Repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nine1one&theme=radical) | ![Commits by time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nine1one&theme=radical&utcOffset=5.5) |
+
+---
+
+## 👀 Profile Views (auto counter)
+
+![Profile Views](https://komarev.com/ghpvc/?username=nine1one&color=dc143c&style=flat-square&label=PROFILE+VIEWS)
+
+---
+
+## ⏱️ WakaTime Stats (if you use WakaTime)
+
+<!-- Replace `YOUR_WAKATIME_API_KEY` with your actual key, then uncomment -->
+<!-- [![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=nine1one&layout=compact&theme=radical)](https://wakatime.com/@nine1one) -->
+
+> *To enable WakaTime stats: sign up at [wakatime.com](https://wakatime.com), install their editor plugin, and replace the username.*
+
+---
+
+## 📌 Pinned Projects (auto-sync from your profile)
+
+*The pinned repositories below are taken directly from your GitHub profile – they update automatically when you change your pinned repos.*
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -58,16 +95,11 @@ Welcome to my GitHub profile! I'm passionate about writing clean code, contribut
 ## 📫 Let's Connect!
 
 - 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/nineoneone)
-- 🐦 **Twitter:** [@nine1one](https://twitter.com/9ayan)
+- 🐦 **Twitter:** [@9ayan](https://twitter.com/9ayan)
 - 📧 **Email:** www@nayanmoni.com
 - 🌐 **Portfolio:** [Visit my website](https://nayanmoni.com)
 
 ---
 
-## 📌 Featured Projects
-
-My best work and most interesting projects are pinned below. Feel free to explore, fork, and star! ⭐
-
----
-
-**Last Updated:** April 2026
+**Last auto-updated:**  
+*Stats refresh every time your profile is viewed – no manual changes needed!*
