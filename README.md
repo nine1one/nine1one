@@ -57,10 +57,10 @@ Welcome to my GitHub profile! I'm passionate about writing clean code, contribut
 
 ## 📫 Let's Connect!
 
-- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/nine1one)
-- 🐦 **Twitter:** [@nine1one](https://twitter.com/nine1one)
-- 📧 **Email:** your.email@example.com
-- 🌐 **Portfolio:** [Visit my website](https://yourportfolio.com)
+- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/nineoneone)
+- 🐦 **Twitter:** [@nine1one](https://twitter.com/9ayan)
+- 📧 **Email:** www@nayanmoni.com
+- 🌐 **Portfolio:** [Visit my website](https://nayanmoni.com)
 
 ---
 
