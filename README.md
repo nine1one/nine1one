@@ -1,105 +1,56 @@
-# 👋 Hi, I'm иiɴᴇ[ᴏɴᴇ]ᴏɴᴇ!
+# `nine1one` // GITHUB METRICS
 
-**Developer | Open Source Enthusiast | Tech Lover**
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=00F7A5&center=true&vCenter=true&width=435&lines=DEVELOPER+ACTIVITY+MONITOR;GITHUB+METRICS+%2F+LIVE+STATISTICS;SYSTEM+STATUS%3A+TRACKING" alt="Terminal status" />
+</p>
 
-Welcome to my GitHub profile! I'm passionate about writing clean code, contributing to open-source projects, and continuously learning new technologies.
-
----
-
-## 📊 GitHub Statistics
-
-![Nine1one's GitHub Stats](https://github-readme-stats.vercel.app/api?username=nine1one&show_icons=true&count_private=true&theme=radical)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=nine1one&style=flat-square&color=00F7A5&label=PROFILE+VIEWS" />
+</p>
 
 ---
 
-## 🔥 Contribution Streak
+### `01` // CONTRIBUTION OVERVIEW
 
-![GitHub Streak](https://streak-stats.demolab.com?user=nine1one&theme=radical)
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nine1one&theme=github_dark" />
+</p>
 
----
+### `02` // GITHUB STATISTICS
 
-## 💻 Most Used Languages
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nine1one&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F7A5&icon_color=00F7A5&text_color=C9D1D9&include_all_commits=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=nine1one&hide_border=true&background=0D1117&ring=00F7A5&fire=00F7A5&currStreakLabel=00F7A5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nine1one&layout=compact&theme=radical)
+### `03` // LANGUAGE DISTRIBUTION
 
----
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nine1one&layout=donut-vertical&hide_border=true&bg_color=0D1117&title_color=00F7A5&text_color=C9D1D9&langs_count=10" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nine1one&theme=github_dark" />
+</p>
 
-## 📈 Activity Graph
+### `04` // ACTIVITY TIMELINE
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nine1one&theme=github-compact)
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nine1one&bg_color=0D1117&color=C9D1D9&line=00F7A5&point=FFFFFF&area=true&area_color=00F7A5&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
+</p>
 
----
+### `05` // DEVELOPMENT PATTERNS
 
-## 🏆 GitHub Trophies (auto-updating)
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nine1one&theme=github_dark&utcOffset=-6" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nine1one&theme=github_dark" />
+</p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=nine1one&theme=radical&no-frame=true&margin-w=15)](https://github.com/ryo-ma/github-profile-trophy)
+### `06` // ACHIEVEMENTS
 
----
-
-## 📅 This Year's Stats (automatic)
-
-![GitHub Stats Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nine1one&theme=radical)
-
-| **Repos per language** | **Most productive times** |
-|------------------------|----------------------------|
-| ![Top Lang by Repo](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nine1one&theme=radical) | ![Commits by time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nine1one&theme=radical&utcOffset=5.5) |
-
----
-
-## 👀 Profile Views (auto counter)
-
-![Profile Views](https://komarev.com/ghpvc/?username=nine1one&color=dc143c&style=flat-square&label=PROFILE+VIEWS)
-
----
-
-## ⏱️ WakaTime Stats (if you use WakaTime)
-
-<!-- Replace `YOUR_WAKATIME_API_KEY` with your actual key, then uncomment -->
-<!-- [![WakaTime Stats](https://github-readme-stats.vercel.app/api/wakatime?username=nine1one&layout=compact&theme=radical)](https://wakatime.com/@nine1one) -->
-
-> *To enable WakaTime stats: sign up at [wakatime.com](https://wakatime.com), install their editor plugin, and replace the username.*
+<p align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=nine1one&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" />
+</p>
 
 ---
 
-## 📌 Pinned Projects (auto-sync from your profile)
-
-*The pinned repositories below are taken directly from your GitHub profile – they update automatically when you change your pinned repos.*
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white)
-
-### Frameworks & Tools
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-## 🎯 About Me
-
-- 💡 Always exploring new technologies and best practices
-- 🤝 Open to collaborations and contributing to meaningful projects
-- 📚 Continuous learner with a growth mindset
-- 🚀 Passionate about building scalable and efficient solutions
-
----
-
-## 📫 Let's Connect!
-
-- 💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/nineoneone)
-- 🐦 **Twitter:** [@9ayan](https://twitter.com/9ayan)
-- 📧 **Email:** www@nayanmoni.com
-- 🌐 **Portfolio:** [Visit my website](https://nayanmoni.com)
-
----
-
-**Last auto-updated:**  
-*Stats refresh every time your profile is viewed – no manual changes needed!*
+<p align="center">
+  <sub>END OF REPORT // GENERATED FROM GITHUB ACTIVITY</sub>
+</p>
