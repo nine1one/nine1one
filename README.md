@@ -1,3 +1,4 @@
+
 # `nine1one` // GITHUB METRICS
 
 <p align="center">
@@ -18,36 +19,48 @@
 
 ### `02` // GITHUB STATISTICS
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nine1one&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F7A5&icon_color=00F7A5&text_color=C9D1D9&include_all_commits=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=nine1one&hide_border=true&background=0D1117&ring=00F7A5&fire=00F7A5&currStreakLabel=00F7A5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" />
-</p>
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=nine1one&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F7A5&icon_color=00F7A5&text_color=C9D1D9&include_all_commits=true" width="100%" alt="GitHub Statistics" />
+</td>
+<td width="50%" align="center">
+<img src="https://streak-stats.demolab.com?user=nine1one&hide_border=true&background=0D1117&ring=00F7A5&fire=00F7A5&currStreakLabel=00F7A5&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="100%" alt="GitHub Streak" />
+</td>
+</tr>
+</table>
 
 ### `03` // LANGUAGE DISTRIBUTION
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nine1one&layout=donut-vertical&hide_border=true&bg_color=0D1117&title_color=00F7A5&text_color=C9D1D9&langs_count=10" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nine1one&theme=github_dark" />
-</p>
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nine1one&layout=donut-vertical&hide_border=true&bg_color=0D1117&title_color=00F7A5&text_color=C9D1D9&langs_count=10" width="100%" alt="Top Languages" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=nine1one&theme=github_dark" width="100%" alt="Repositories Per Language" />
+</td>
+</tr>
+</table>
 
 ### `04` // ACTIVITY TIMELINE
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nine1one&bg_color=0D1117&color=C9D1D9&line=00F7A5&point=FFFFFF&area=true&area_color=00F7A5&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nine1one&bg_color=0D1117&color=C9D1D9&line=00F7A5&point=FFFFFF&area=true&area_color=00F7A5&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY&height=300" alt="GitHub Contribution Activity Graph" />
 </p>
 
 ### `05` // DEVELOPMENT PATTERNS
 
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nine1one&theme=github_dark&utcOffset=-6" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nine1one&theme=github_dark" />
-</p>
-
-### `06` // ACHIEVEMENTS
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=nine1one&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=8" />
-</p>
+<table>
+<tr>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=nine1one&theme=github_dark&utcOffset=-6" width="100%" alt="Productive Time" />
+</td>
+<td width="50%" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=nine1one&theme=github_dark" width="100%" alt="Most Used Commit Language" />
+</td>
+</tr>
+</table>
 
 ---
 
